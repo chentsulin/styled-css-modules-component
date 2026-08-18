@@ -41,7 +41,7 @@ This creates two react components, `<Title>` and `<Wrapper>`:
 
 ```js
 import React from 'react';
-import styled from 'styled-css-module-components';
+import styled from 'styled-css-modules-component';
 
 import styles from './styles.css';
 
@@ -88,7 +88,7 @@ Styled components pass on all their props. This is a styled `<input>`:
 
 ```js
 import React from 'react';
-import styled from 'styled-css-modules-components';
+import styled from 'styled-css-modules-component';
 
 import styles from './styles.css';
 
